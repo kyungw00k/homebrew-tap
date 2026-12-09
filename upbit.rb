@@ -5,21 +5,21 @@
 class Upbit < Formula
   desc "AI-native CLI for Upbit cryptocurrency exchange"
   homepage "https://github.com/kyungw00k/upbit"
-  version "1.6.0"
+  version "1.7.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/kyungw00k/upbit/releases/download/v1.6.0/upbit_darwin_amd64.tar.gz"
-      sha256 "40f7bae5b354088ebfd202f63806d54b3bcc96b67484601767891defb2767630"
+      url "https://github.com/kyungw00k/upbit/releases/download/v1.7.0/upbit_darwin_amd64.tar.gz"
+      sha256 "2c4084a474de96d304812e6e43a355fe89dffb30ce96a0f6a97e3dbde6babee0"
 
       def install
         bin.install "upbit"
       end
     end
     on_arm do
-      url "https://github.com/kyungw00k/upbit/releases/download/v1.6.0/upbit_darwin_arm64.tar.gz"
-      sha256 "b4bdd423b901895325a570b93dc3cb7738a1c83230d263404f4f4a41c94971a4"
+      url "https://github.com/kyungw00k/upbit/releases/download/v1.7.0/upbit_darwin_arm64.tar.gz"
+      sha256 "9fb2726f891fdf5fba9169379e10fadd711fc2eb940ddfd6c2be11e1a642c9fc"
 
       def install
         bin.install "upbit"
@@ -30,8 +30,8 @@ class Upbit < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/kyungw00k/upbit/releases/download/v1.6.0/upbit_linux_amd64.tar.gz"
-        sha256 "1b7c401a600260db875a04ec4bc6ba26a05fa62b8deac65f5d30e885d4637eda"
+        url "https://github.com/kyungw00k/upbit/releases/download/v1.7.0/upbit_linux_amd64.tar.gz"
+        sha256 "86218bd3a2162919d794b41dcff4dd25f739856c039a7abad27cdf84829d7ce8"
 
         def install
           bin.install "upbit"
@@ -40,8 +40,8 @@ class Upbit < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/kyungw00k/upbit/releases/download/v1.6.0/upbit_linux_arm64.tar.gz"
-        sha256 "a6e58ad2fe7153fc6edcf61635af49571df3fd131751129244c65b57d238e163"
+        url "https://github.com/kyungw00k/upbit/releases/download/v1.7.0/upbit_linux_arm64.tar.gz"
+        sha256 "5582990ddb1eb859969695ea6d7d6f334ab7689b4c12154003510387b03bf5b3"
 
         def install
           bin.install "upbit"
